@@ -1,0 +1,6 @@
+{
+  "name": "Mohalla Fund API & Backend Workbench",
+  "description": "FastAPI + Supabase PostgreSQL backend blueprint, raw SQL migrations with RLS, and interactive API explorer for the fictional Model Town neighbourhood demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
